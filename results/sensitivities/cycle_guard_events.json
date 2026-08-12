@@ -1,0 +1,26 @@
+{
+  "termination_rule": "At the first repeated full canonical restart state, return the best visited state by rounded objective and full route tuple.",
+  "events": [
+    {
+      "scenario": "next_ranked_public_depot",
+      "layout_id": "msd-floor-11740",
+      "k": 8,
+      "first_iteration": 7,
+      "repeat_iteration": 9,
+      "cycle_length": 2,
+      "unique_boundary_states": 9,
+      "selected_state_sha256": "69b20a06772bf8e5f2eff2af44088bdf79f26a63153a8d6a2967c409defc4f87"
+    },
+    {
+      "scenario": "workload_area_only",
+      "layout_id": "msd-floor-649",
+      "k": 7,
+      "first_iteration": 0,
+      "repeat_iteration": 2,
+      "cycle_length": 2,
+      "unique_boundary_states": 2,
+      "selected_state_sha256": "f994c387474ad623381b37a256c5cc75d6e123aa183886e99994c92e6fdc342c"
+    }
+  ],
+  "noncycle_cells_checked_for_equivalence": 1349
+}

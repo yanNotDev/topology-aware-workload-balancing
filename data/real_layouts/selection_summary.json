@@ -1,0 +1,51 @@
+{
+  "protocol_version": "real-layout-v1",
+  "selection_opened_no_planner_outputs": true,
+  "archive_candidates": 4572,
+  "eligible_floors_before_one_per_building": 926,
+  "eligible_buildings": 538,
+  "eligible_sites": 330,
+  "selected_layouts": 30,
+  "selected_by_room_count_stratum": {
+    "16-24": 11,
+    "25-39": 10,
+    "40-100": 9
+  },
+  "selected_pruned_unreachable_transit_nodes": 6,
+  "exclusions_by_primary_reason": {
+    "fewer_than_16_service_rooms": 1994,
+    "invalid_vertex_or_polygon": 139,
+    "more_than_100_service_rooms": 31,
+    "no_public_transit_node_incident_to_entrance": 405,
+    "service_rooms_disconnected_from_depot": 1077
+  },
+  "service_subtypes": [
+    "BATHROOM",
+    "BEDROOM",
+    "DINING",
+    "KITCHEN",
+    "KITCHEN_DINING",
+    "LIVING_DINING",
+    "LIVING_ROOM",
+    "ROOM",
+    "STOREROOM"
+  ],
+  "transit_subtypes": [
+    "CORRIDOR",
+    "CORRIDORS_AND_HALLS",
+    "ELEVATOR",
+    "STAIRCASE"
+  ],
+  "removed_subtypes": [
+    "BALCONY",
+    "SHAFT",
+    "TERRACE",
+    "VOID"
+  ],
+  "depot_rule": "PUBLIC transit node incident to at least one entrance edge; rank by descending incident entrance count, descending total source degree, ascending x, y, source vertex ID",
+  "edge_weight_rule": "Euclidean source-centroid distance in meters",
+  "minimum_retained_edge_length_m": 1e-06,
+  "source_archive": "msd_01_json.zip",
+  "source_archive_bytes": 319874592,
+  "source_archive_sha256": "c52a9e0064e0feab28feada5c192940d694eaecd9b16c569addabd859bfd017a"
+}

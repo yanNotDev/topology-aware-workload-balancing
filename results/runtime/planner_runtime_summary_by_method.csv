@@ -1,0 +1,7 @@
+layout_family,method,observations,wall_median_ms,wall_q1_ms,wall_q3_ms,cpu_median_ms,cpu_q1_ms,cpu_q3_ms
+real,graph_metric_kmedoids,1470,13.222750000000001,7.803975,44.752925000000005,15.625,0.0,46.875
+real,spatial_kmeans,1470,74.82145,60.116075,94.99,62.5,46.875,78.125
+real,topology_balanced,1470,126.57495,61.83545,350.6744,109.375,46.875,312.5
+synthetic,graph_metric_kmedoids,147,18.2824,14.77895,23.0929,15.625,15.625,15.625
+synthetic,spatial_kmeans,147,71.7922,62.82585,88.25880000000001,62.5,46.875,78.125
+synthetic,topology_balanced,147,173.8373,156.3641,196.13705,140.625,125.0,171.875

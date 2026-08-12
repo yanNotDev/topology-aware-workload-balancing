@@ -1,0 +1,46 @@
+REAL-LAYOUT DATA LICENSE AND ATTRIBUTION
+
+The derived real-layout benchmark tables and graphs in this project are shared
+under the Creative Commons Attribution-ShareAlike 4.0 International license:
+
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Sources (accessed August 11, 2026)
+
+1. C. van Engelenburg, F. Mostafavi, E. Kuhn, Y. Jeon, M. Franzen,
+   M. Standfest, J. van Gemert, and S. Khademi. "MSD: a benchmark dataset for
+   floor plan generation of building complexes." Computer Vision - ECCV 2024,
+   LNCS 15116, pp. 60-75, Springer, 2025.
+   https://doi.org/10.1007/978-3-031-73636-0_4
+
+2. W. Jabi. Modified Swiss Dwellings JSON Dataset, Version 1. Zenodo, 2025.
+   https://doi.org/10.5281/zenodo.17294451
+   https://zenodo.org/records/17294451
+
+3. M. Standfest, M. Franzen, Y. Schroder, L. Gonzalez Medina,
+   Y. Villanueva Hernandez, J. H. Buck, Y.-L. Tan, M. Niedzwiecka, and
+   R. Colmegna. Swiss Dwellings: a large dataset of apartment models including
+   aggregated geolocation-based simulation results covering viewshed, natural
+   light, traffic noise, centrality and geometric analysis, Version 3.0.0.
+   Zenodo, 2022.
+   https://doi.org/10.5281/zenodo.7788422
+   https://zenodo.org/records/7788422
+
+4. Creator-hosted Modified Swiss Dwellings v6 release and license record.
+   https://www.kaggle.com/datasets/caspervanengelenburg/modified-swiss-dwellings
+
+Changes made
+
+The source was modified by applying the study's floor eligibility criteria;
+mapping semantic area types to service, transit, or removed categories;
+retaining door, passage, and entrance adjacency; selecting one floor per site
+and building by a deterministic hash rule; computing edge weights from metric
+area centroids; choosing a public circulation depot by a deterministic rule;
+pruning disconnected transit-only remnants; canonicalizing internal node
+identifiers; and releasing an anonymous 30-floor benchmark subset with
+selection-summary and provenance tables. No address or geolocation field is included.
+
+The Zenodo JSON record declares CC BY 4.0, while the creator-hosted MSD v6
+release declares CC BY-SA 4.0. The derived files are therefore conservatively
+distributed under CC BY-SA 4.0. This notice describes the project's licensing
+treatment and is not legal advice.
